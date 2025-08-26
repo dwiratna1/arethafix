@@ -63,7 +63,7 @@
         <a href="{{ route('customer.history.index') }}"
            class="flex items-center p-2 rounded-lg 
            {{ request()->routeIs('customer.history.index') ? 'bg-purple-100 text-purple-700 font-semibold' : 'hover:bg-purple-50' }}">
-          <i class="ph ph-clock-counter-clockwise mr-2 text-purple-500"></i> History Reservasi
+          <i class="ph ph-clock-counter-clockwise mr-2 text-purple-500"></i> History Reservasiiii
         </a>
 
         @auth
